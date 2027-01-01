@@ -1,0 +1,6 @@
+{
+  "name": "IronPulse Gym — Membership Management System",
+  "description": "Manage gym memberships, student admissions, Indian rupee billing, expiry reminders, renewals, and role-based member access.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
